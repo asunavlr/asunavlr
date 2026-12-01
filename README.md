@@ -11,6 +11,8 @@ I build products end to end and keep them running: APIs, data models, web and mo
 
 **[ATLAS](https://github.com/asunavlr/atlas)** · ask a business question and six LangGraph agents investigate it: guarded text-to-SQL, hybrid RAG with reranking, a verifier that rejects unsupported claims, and a cited report with actions that wait for human approval. Traced with OpenTelemetry, measured with an eval lab (MRR 0.892 → 0.983 with reranking). Runs for $0.
 
+**[Try the live demo](https://atlas-kevinmatos.vercel.app)** · [code](https://github.com/asunavlr/atlas)
+
 `LangGraph` `FastAPI` `PostgreSQL + pgvector` `sqlglot` `OpenTelemetry` `Prometheus` `Grafana` `Next.js`
 
 ## In production
