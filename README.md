@@ -7,6 +7,12 @@ Relocating to **Dublin, Ireland** in January 2027 and open to software engineeri
 
 I build products end to end and keep them running: APIs, data models, web and mobile apps, AI features and the infrastructure under them. Most of my work is in production for paying clients.
 
+## Featured: ATLAS
+
+**[ATLAS](https://github.com/asunavlr/atlas)** · ask a business question and six LangGraph agents investigate it: guarded text-to-SQL, hybrid RAG with reranking, a verifier that rejects unsupported claims, and a cited report with actions that wait for human approval. Traced with OpenTelemetry, measured with an eval lab (MRR 0.892 → 0.983 with reranking). Runs for $0.
+
+`LangGraph` `FastAPI` `PostgreSQL + pgvector` `sqlglot` `OpenTelemetry` `Prometheus` `Grafana` `Next.js`
+
 ## In production
 
 | Product | What it is | My part |
@@ -23,6 +29,7 @@ Plus 40+ websites delivered for clients through my studio, [Comply](https://comp
 
 | Repo | Highlights | Stack |
 | --- | --- | --- |
+| [atlas](https://github.com/asunavlr/atlas) | Multi-agent investigations: LangGraph agents, hybrid RAG + reranking, guarded SQL, verifier, OpenTelemetry tracing, eval gate in CI | Python, LangGraph, FastAPI, pgvector, Next.js |
 | [wallet-service](https://github.com/asunavlr/wallet-service) | Idempotent financial transactions over HTTP and SQS, outbox/inbox, reconciliation, 284 tests incl. race and e2e | Go, PostgreSQL, SQS, Keycloak, Prometheus |
 | [rag-platform](https://github.com/asunavlr/rag-platform) | Multi-tenant RAG: hybrid vector + lexical retrieval, RRF, reranking, cited answers, retrieval eval in CI | Python, FastAPI, pgvector |
 | [gaia-agent](https://github.com/asunavlr/gaia-agent) | Agent for the GAIA benchmark using headless Claude Code as the tool loop; 70% (14/20) on the HF Agents Course leaderboard | Python, Claude Code |
